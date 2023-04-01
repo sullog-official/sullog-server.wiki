@@ -1,5 +1,9 @@
 # accesstoken, refreshtoken 발급방법
+1. 아무 브라우져에서 [이 url](https://www.notion.so/shinwonse/oauth-flow-b274d1433115458e9ef3fe78ff3f2ac5#145e0cff5bb74f739ea94b7494f268d1) 요청
+2. 
 
+<details>
+<summary>deprecated </summary>
 1. http://localhost:8877/oauth2/authorization/kakao 로 요청
 
     ![image](https://user-images.githubusercontent.com/48347010/222501170-3e3f65a8-623c-4fe2-a5a6-3f9321ee7111.png)
@@ -17,5 +21,5 @@
          ![image](https://user-images.githubusercontent.com/48347010/222503033-e739d11d-0486-4579-8a24-ff32ab207660.png)
 
 결론: jwt토큰을 얻기위해서 셀프로 할 일은 1번밖에 없음! 자동으로 나오는 카카오 로그인 성공하면, jwt토큰 발급화면이 나옴
-
+</details>
 
