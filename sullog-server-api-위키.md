@@ -1,6 +1,9 @@
 # accesstoken, refreshtoken 발급방법
 1. 아무 브라우져에서 [이 url](https://www.notion.so/shinwonse/oauth-flow-b274d1433115458e9ef3fe78ff3f2ac5#145e0cff5bb74f739ea94b7494f268d1) 요청
-2. 
+2. 네트워크 탭에서 인가코드 확인 (참고: 인가코드는 1회용이므로, 여러번 테스트하고 싶을 경우 이 절차를 새로 수행해야 함)
+<img width="665" alt="image" src="https://user-images.githubusercontent.com/48347010/229276368-29ed3555-66c2-448f-bce7-cc33cd0d4c00.png">
+3. {sullog alpha serer host}/kakao?code={인가코드} 요청
+4. 헤더에서 accesstoken(Authorization 필드), refresh token(Refresh 필드) 조회
 
 <details>
 <summary>deprecated </summary>
