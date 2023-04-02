@@ -3,7 +3,7 @@
 2. 네트워크 탭에서 인가코드 확인 (참고: 인가코드는 1회용이므로, 여러번 테스트하고 싶을 경우 이 절차를 새로 수행해야 함)
 <img width="665" alt="image" src="https://user-images.githubusercontent.com/48347010/229276368-29ed3555-66c2-448f-bce7-cc33cd0d4c00.png">
 
-3. {sullog alpha serer host}/kakao?code={인가코드} 요청
+3. {sullog alpha server host}/kakao?code={인가코드} 요청
 4. 헤더에서 accesstoken(Authorization 필드), refresh token(Refresh 필드) 조회
 
 <details>
